@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body onload="checkAuth(); showDate(); showUsername();">
+
+<!-- Navbar -->
+<nav class="navbar">
+  <h2 class="logo">🔐 AuthSystem</h2>
+
+  <div class="nav-right">
+    <div class="notification">
+      🔔 <span class="badge">3</span>
+    </div>
+
+    <div class="profile">
+      <img src="https://i.pravatar.cc/100?img=12" alt="User">
+    <span id="loggedUser">User</span>
+    </div>
+
+    <button onclick="logout()">Logout</button>
+  </div>
+</nav>
+
+<div class="dashboard-container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h3>Menu</h3>
+    <ul>
+      <li>🏠 Dashboard</li>
+      <li>👤 Profile</li>
+      <li>⚙ Settings</li>
+      <li onclick="logout()">🚪 Logout</li>
+    </ul>
+  </aside>
+
+  <!-- Main -->
+  <main class="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Welcome Back 👋</h1>
+        <p>Your account is secure and active.</p>
+      </div>
+
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+    </section>
+
+    <!-- Cards -->
+    <section class="cards">
+      <div class="card">
+        <h3>Account Status</h3>
+        <p>✅ Active</p>
+      </div>
+
+      <div class="card">
+        <h3>Security Level</h3>
+        <p>🔒 High</p>
+      </div>
+
+      <div class="card">
+        <h3>Login Count</h3>
+        <p>25</p>
+      </div>
+    </section>
+
+    <!-- Widgets -->
+    <section class="widgets">
+      <div class="calendar-widget">
+        <h3>📅 Calendar</h3>
+        <p id="currentDate"></p>
+      </div>
+
+      <div class="notification-box">
+        <h3>🔔 Notifications</h3>
+        <ul>
+          <li>Login successful today</li>
+          <li>Password secure</li>
+          <li>No suspicious activity</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
