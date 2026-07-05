@@ -24,19 +24,33 @@ The system is designed for learning authentication flow and frontend form handli
 
 ## 📂 Project Structure
 auth-system/
+
 │
+
 ├── index.html # Login Page
+
 ├── register.html # Registration Page
+
 ├── dashboard.html # Protected Page
+
 │
+
 ├── css/
+
 │ └── style.css # Styling file
+
 │
+
 ├── js/
+
 │ ├── login.js # Login logic
+
 │ ├── register.js # Registration logic
+
 │ └── auth.js # Authentication handling
+
 │
+
 └── README.md
 
 ## ▶️ How to Run the Project
